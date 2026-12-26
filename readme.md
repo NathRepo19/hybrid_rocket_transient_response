@@ -24,8 +24,8 @@ Changes in heat input are applied as step changes.
 ## Mathematical model
 
 The simulation setup is shown below. The coordinate origin is at the fuel surface, and depth increases into the fuel.
+<img src="schematic.png" style="background-color: white; padding: 10px; border-radius: 5px;" alt="Description">
 
-![Schematic of the one-dimensional fuel-slab model](schematic.png)
 
 ### Governing equation
 
@@ -204,7 +204,8 @@ The example simulation uses the following parameters for PMMA solid fuel:
 | Throttle-down | 50% heat-input reduction at 3 s |
 | Total simulation time | 5 s |
 
-![Temperature profiles, regression-rate history, and surface-temperature history](rep_plot.png)
+<img src="rep_plot.png" style="background-color: white; padding: 10px; border-radius: 5px;" alt="Description">
+
 
 The regression rate overshoots upon ignition before settling toward a steady value. A similar transient response occurs after throttle-down.
 
