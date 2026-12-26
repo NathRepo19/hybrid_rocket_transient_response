@@ -84,7 +84,13 @@ R(\bar{t}) &= \frac{\dot{r}(t)}{\dot{r}_{\mathrm{ref}}}.
 \end{aligned}
 ```
 
-Here, $T_{s,\mathrm{ref}}$ is the reference surface temperature, $\dot{r}_{\mathrm{ref}}$ is the reference regression rate, and $\delta_{\mathrm{ref}}$ is the reference thermal layer thickness.
+Here, 
+$T_{s,\mathrm{ref}}$ 
+is the reference surface temperature, 
+
+$\dot{r}_{\mathrm{ref}}$ 
+
+is the reference regression rate, and $\delta_{\mathrm{ref}}$ is the reference thermal layer thickness.
 
 The normalized boundary conditions are:
 
@@ -104,7 +110,11 @@ E_Q = \frac{\dot{Q}_w(t)}{\dot{r}_{\mathrm{ref}}\rho C\Delta T},
 E_L = \frac{L_v}{C\Delta T}.
 ```
 
-$C$ is the fuel's specific heat. $E_Q$ represents the normalized incident heat flux, while $E_L$ is a fuel property held fixed during a simulation run.
+$C$ is the fuel's specific heat. 
+$E_Q$ 
+represents the normalized incident heat flux, while 
+$E_L$ 
+is a fuel property held fixed during a simulation run.
 
 ## Simulation stages
 
@@ -121,7 +131,7 @@ For constant incident heat flux, the analytical solution is:
 
 ```math
 \bar{T}(\bar{x},\bar{t})
-= 2E_Q\sqrt{\bar{t}}\,\operatorname{ierfc}
+= 2E_Q\sqrt{\bar{t}}\,ierfc
 \left(\frac{\bar{x}}{2\sqrt{\bar{t}}}\right).
 ```
 
@@ -139,7 +149,7 @@ The temperature distribution at ignition is:
 
 ```math
 \bar{T}(\bar{x},\bar{t}_{\mathrm{ign}})
-= \sqrt{\pi}\,\operatorname{ierfc}
+= \sqrt{\pi}\,ierfc
 \left(\frac{E_Q\bar{x}}{\sqrt{\pi}}\right).
 ```
 
